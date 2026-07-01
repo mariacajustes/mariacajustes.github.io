@@ -1,0 +1,2007 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>María C Ajustes y Costuras | Arreglos de Ropa en Popayán</title>
+
+<meta name="description" content="Especialistas en arreglos de ropa, ajustes, reparaciones y productos de satén en Popayán.">
+
+<meta name="theme-color" content="#d98097">
+
+<!-- Google Fonts -->
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<!-- Font Awesome -->
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+<style>
+
+/*==========================
+RESET
+===========================*/
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+scroll-behavior:smooth;
+}
+
+html{
+overflow-x:hidden;
+}
+
+body{
+
+font-family:'Poppins',sans-serif;
+background:#fffafc;
+color:#333;
+overflow-x:hidden;
+
+}
+
+img{
+display:block;
+max-width:100%;
+}
+
+a{
+text-decoration:none;
+color:inherit;
+}
+
+ul{
+list-style:none;
+}
+
+section{
+padding:90px 8%;
+}
+
+.container{
+width:min(1200px,100%);
+margin:auto;
+}
+
+/*==========================
+VARIABLES
+===========================*/
+
+:root{
+
+--primary:#d98097;
+--primary-dark:#c76882;
+--secondary:#f8edf1;
+--text:#333;
+--gray:#666;
+--white:#fff;
+--radius:18px;
+--shadow:0 15px 40px rgba(0,0,0,.08);
+--transition:.35s;
+
+}
+
+/*==========================
+HEADER
+===========================*/
+
+header{
+
+position:fixed;
+top:0;
+left:0;
+width:100%;
+z-index:999;
+
+transition:.4s;
+
+}
+
+header.active{
+
+background:white;
+
+box-shadow:0 5px 25px rgba(0,0,0,.08);
+
+}
+
+nav{
+
+display:flex;
+justify-content:space-between;
+align-items:center;
+
+padding:22px 8%;
+
+}
+
+.logo{
+
+font-size:30px;
+font-weight:700;
+color:var(--primary);
+
+}
+
+.logo span{
+
+color:#333;
+
+}
+
+.menu{
+
+display:flex;
+gap:35px;
+
+}
+
+.menu a{
+
+font-weight:500;
+position:relative;
+
+}
+
+.menu a::after{
+
+content:'';
+
+position:absolute;
+
+left:0;
+bottom:-6px;
+
+width:0;
+height:2px;
+
+background:var(--primary);
+
+transition:.3s;
+
+}
+
+.menu a:hover::after{
+
+width:100%;
+
+}
+
+.cta{
+
+background:var(--primary);
+
+color:white;
+
+padding:14px 28px;
+
+border-radius:50px;
+
+font-weight:600;
+
+transition:var(--transition);
+
+}
+
+.cta:hover{
+
+background:var(--primary-dark);
+
+transform:translateY(-3px);
+
+}
+
+.menu-btn{
+
+display:none;
+
+font-size:30px;
+
+cursor:pointer;
+
+}
+
+/*==========================
+HERO
+===========================*/
+.hero{
+
+    min-height:100vh;
+
+    display:flex;
+
+    align-items:center;
+
+    background:
+    linear-gradient(
+        rgba(0,0,0,.35),
+        rgba(0,0,0,.20)
+    ),
+    url("images/hero.jpg");
+
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+
+}
+
+.hero-grid{
+
+display:grid;
+
+grid-template-columns:1.2fr .8fr;
+
+align-items:center;
+
+gap:60px;
+
+}
+
+.badge{
+
+    display:inline-block;
+
+    background:rgba(255,255,255,.18);
+
+    backdrop-filter:blur(10px);
+
+    border:1px solid rgba(255,255,255,.30);
+
+    color:white;
+
+    padding:12px 22px;
+
+    border-radius:50px;
+
+    font-size:14px;
+
+    font-weight:600;
+
+    margin-bottom:25px;
+
+}
+
+.hero h1{
+
+    color:white;
+
+    font-size:64px;
+
+    line-height:1.1;
+
+    margin-bottom:25px;
+
+    text-shadow:
+
+        0 3px 12px rgba(0,0,0,.35);
+
+}
+
+.hero h1 span{
+
+color:#ffd6e2;
+
+}
+
+.hero p{
+
+    color:rgba(255,255,255,.92);
+
+    text-shadow:
+
+        0 2px 8px rgba(0,0,0,.25);
+
+}
+
+.hero-buttons{
+
+    display:flex;
+
+    gap:20px;
+
+    flex-wrap:wrap;
+
+    margin-top:20px;
+
+}
+
+.btn{
+
+padding:16px 34px;
+
+border-radius:50px;
+
+font-weight:600;
+
+transition:var(--transition);
+
+display:inline-flex;
+
+align-items:center;
+
+gap:10px;
+
+}
+
+.btn-primary{
+
+    background:var(--primary);
+
+    color:white;
+
+    border:2px solid var(--primary);
+
+    box-shadow:0 10px 25px rgba(217,128,151,.35);
+
+}
+
+.btn-primary:hover{
+
+    background:var(--primary-dark);
+
+    border-color:var(--primary-dark);
+
+    transform:translateY(-4px);
+
+}
+
+.btn-outline{
+
+    background:white;
+
+    color:var(--primary);
+
+    border:2px solid white;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.18);
+
+}
+
+.btn-outline:hover{
+
+    background:#f8f8f8;
+
+    color:var(--primary-dark);
+
+    transform:translateY(-4px);
+
+}
+
+/*=========================================
+TARJETA HERO PREMIUM
+=========================================*/
+
+.hero-card{
+
+    position:relative;
+
+    overflow:hidden;
+
+    background:rgba(255,255,255,.88);
+
+    backdrop-filter:blur(18px);
+
+    -webkit-backdrop-filter:blur(18px);
+
+    border:1px solid rgba(255,255,255,.35);
+
+    border-radius:35px;
+
+    padding:38px;
+
+    box-shadow:
+        0 25px 60px rgba(0,0,0,.18),
+        0 10px 25px rgba(0,0,0,.08);
+
+    transition:.4s ease;
+
+}
+
+.hero-card:hover{
+
+    transform:translateY(-8px);
+
+    box-shadow:
+        0 35px 70px rgba(0,0,0,.22),
+        0 15px 35px rgba(0,0,0,.10);
+
+}
+
+/* Línea superior */
+
+.hero-card::before{
+
+    content:"";
+
+    position:absolute;
+
+    top:0;
+    left:0;
+
+    width:100%;
+    height:6px;
+
+    background:linear-gradient(
+        90deg,
+        #d98097,
+        #f3c1cf,
+        #d98097
+    );
+
+}
+
+/* Título */
+
+.hero-card h3{
+
+    color:#2d2d2d;
+
+    font-size:28px;
+
+    margin-bottom:30px;
+
+    font-weight:700;
+
+}
+
+/* Texto */
+
+.hero-card p{
+
+    color:#666;
+
+    line-height:1.7;
+
+}
+
+/* Items */
+
+.hero-card .item{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:18px;
+
+    margin:22px 0;
+
+}
+
+/* Iconos */
+
+.hero-card i{
+
+    width:62px;
+
+    height:62px;
+
+    background:linear-gradient(
+        135deg,
+        #ffe9ef,
+        #ffd6e2
+    );
+
+    border-radius:50%;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    color:var(--primary);
+
+    font-size:24px;
+
+    flex-shrink:0;
+
+    box-shadow:0 8px 18px rgba(217,128,151,.25);
+
+}
+
+/* Texto de cada item */
+
+.hero-card .item strong{
+
+    display:block;
+
+    color:#2b2b2b;
+
+    font-size:17px;
+
+    margin-bottom:4px;
+
+}
+
+.hero-card .item span{
+
+    display:block;
+
+    color:#666;
+
+    font-size:14px;
+
+    line-height:1.5;
+
+}
+}
+/*==========================
+SECTION TITLE
+===========================*/
+
+.section-title{
+
+text-align:center;
+
+margin-bottom:60px;
+
+}
+
+.section-title h2{
+
+font-size:42px;
+
+margin-bottom:15px;
+
+}
+
+.section-title p{
+
+max-width:700px;
+
+margin:auto;
+
+color:var(--gray);
+
+line-height:1.8;
+
+}
+
+/*==========================
+CARDS
+===========================*/
+
+.grid{
+
+display:grid;
+
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+
+gap:30px;
+
+}
+
+.card{
+
+background:white;
+
+padding:35px;
+
+border-radius:20px;
+
+box-shadow:var(--shadow);
+
+transition:var(--transition);
+
+}
+
+.card:hover{
+
+transform:translateY(-10px);
+
+}
+
+.card i{
+
+font-size:45px;
+
+color:var(--primary);
+
+margin-bottom:20px;
+
+}
+
+.card h3{
+
+margin-bottom:15px;
+
+}
+
+.card p{
+
+line-height:1.8;
+
+color:var(--gray);
+
+}
+
+/*==========================
+RESPONSIVE
+===========================*/
+
+@media(max-width:992px){
+
+.hero-grid{
+
+grid-template-columns:1fr;
+
+}
+
+.hero{
+
+text-align:center;
+
+}
+
+.hero-card{
+
+max-width:450px;
+
+margin:auto;
+
+}
+
+.menu{
+
+position:fixed;
+
+left:-100%;
+
+top:82px;
+
+width:100%;
+
+background:white;
+
+padding:40px;
+
+flex-direction:column;
+
+box-shadow:0 10px 30px rgba(0,0,0,.08);
+
+transition:.4s;
+
+}
+
+.menu.active{
+
+left:0;
+
+}
+
+.menu-btn{
+
+display:block;
+
+}
+
+}
+
+@media(max-width:768px){
+
+.hero h1{
+
+font-size:42px;
+
+}
+
+.hero p{
+
+font-size:18px;
+
+}
+
+.btn{
+
+width:100%;
+
+justify-content:center;
+
+}
+
+.hero-buttons{
+
+justify-content:center;
+
+}
+
+section{
+
+padding:80px 6%;
+
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header id="header">
+
+<nav>
+
+<a href="#" class="logo">
+
+María <span>C</span>
+
+</a>
+
+<ul class="menu" id="menu">
+
+<li><a href="#inicio">Inicio</a></li>
+
+<li><a href="#nosotros">Nosotros</a></li>
+
+<li><a href="#servicios">Servicios</a></li>
+
+<li><a href="#galeria">Galería</a></li>
+
+<li><a href="#contacto">Contacto</a></li>
+
+</ul>
+
+<div class="menu-btn" id="menu-btn">
+
+<i class="fa-solid fa-bars"></i>
+
+</div>
+
+</nav>
+
+</header>
+
+<!-- HERO -->
+
+<section class="hero" id="inicio">
+
+<div class="container">
+
+<div class="hero-grid">
+
+<div>
+
+<div class="badge">
+
+✨ Calidad • Puntualidad • Confianza
+
+</div>
+
+<h1>
+
+Transformamos tus prendas para que luzcan <span>perfectas.</span>
+
+</h1>
+
+<p>
+
+En <strong>María C Ajustes y Costuras</strong> nos especializamos en realizar arreglos y ajustes de prendas para dama, caballero y niños, cuidando cada detalle para lograr un acabado impecable. Además, elaboramos productos en satén de alta calidad, diseñados para brindar comodidad, elegancia y un mejor cuidado de tu cabello y tu piel.
+
+</p>
+
+<div class="hero-buttons">
+
+<a href="https://wa.me/573115718471?text=¡Hola!%20Vi%20su%20página%20web%20y%20quisiera%20recibir%20más%20información%20sobre%20sus%20servicios%20y%20productos."
+   class="btn btn-primary"
+   target="_blank">
+
+    <i class="fa-brands fa-whatsapp"></i>
+    Solicitar cotización
+
+</a>
+
+<a href="#servicios" class="btn btn-outline">
+
+Ver Servicios
+
+</a>
+
+</div>
+
+</div>
+
+<div class="hero-card">
+
+<h3>¿Por qué elegirnos?</h3>
+
+<div class="item">
+
+<i class="fa-solid fa-scissors"></i>
+
+<div>
+
+<strong>Acabados profesionales</strong>
+
+<p>Cada prenda recibe atención al detalle.</p>
+
+</div>
+
+</div>
+
+<div class="item">
+
+<i class="fa-solid fa-clock"></i>
+
+<div>
+
+<strong>Entregas puntuales</strong>
+
+<p>Respetamos los tiempos acordados.</p>
+
+</div>
+
+</div>
+
+<div class="item">
+
+<i class="fa-solid fa-heart"></i>
+
+<div>
+
+<strong>Atención personalizada</strong>
+
+<p>Te asesoramos para encontrar el mejor ajuste.</p>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!--
+=====================================
+AQUÍ COMIENZA LA PARTE 2
+NO BORRES ESTA LÍNEA
+=====================================
+-->
+<!-- ===========================
+NOSOTROS
+=========================== -->
+
+<section id="nosotros">
+
+    <div class="container">
+
+        <div class="hero-grid">
+
+            <div>
+
+                <img src="images/nosotros.jpg"
+   		  	alt="Nuestro taller"
+     			style="border-radius:25px; box-shadow:var(--shadow);">
+
+            </div>
+
+            <div>
+
+                <div class="badge">
+                    Desde hace años cuidando cada detalle
+                </div>
+
+                <h2 style="font-size:42px;margin-bottom:25px;">
+                    Más que arreglar ropa,
+                    <span style="color:var(--primary);">
+                    renovamos tus prendas favoritas.
+                    </span>
+                </h2>
+
+                <p style="line-height:1.9;color:var(--gray);margin-bottom:20px;">
+
+                    En <strong>María C Ajustes y Costuras</strong> creemos que cada
+                    prenda tiene una historia.
+
+                    Nuestro trabajo consiste en devolverle su mejor versión
+                    mediante ajustes precisos, reparaciones de calidad y
+                    acabados profesionales.
+
+                </p>
+
+                <p style="line-height:1.9;color:var(--gray);margin-bottom:35px;">
+
+                    También elaboramos productos en satén pensados para el
+                    cuidado del cabello y la piel, utilizando materiales de
+                    excelente calidad y diseños elegantes.
+
+                </p>
+
+                <a href="#contacto" class="btn btn-primary">
+
+                    <i class="fa-solid fa-phone"></i>
+
+                    Contáctanos
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+
+
+<!-- ===========================
+SERVICIOS
+=========================== -->
+
+<section id="servicios"
+style="background:linear-gradient(to bottom,#fff,#fff8fa);">
+
+<div class="container">
+
+<div class="section-title">
+
+<h2>
+
+Nuestros Servicios
+
+</h2>
+
+<p>
+
+Ofrecemos soluciones personalizadas para que tus prendas
+luzcan impecables y se ajusten perfectamente a ti.
+
+</p>
+
+</div>
+
+<div class="grid">
+
+<div class="card">
+
+<i class="fa-solid fa-shirt"></i>
+
+<h3>
+
+Arreglos para Dama
+
+</h3>
+
+<p>
+
+Vestidos, blusas, pantalones, faldas, uniformes,
+chaquetas y mucho más.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<i class="fa-solid fa-user-tie"></i>
+
+<h3>
+
+Arreglos para Caballero
+
+</h3>
+
+<p>
+
+Ajustes de pantalones, camisas, sacos,
+chaquetas y prendas formales.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<i class="fa-solid fa-child-reaching"></i>
+
+<h3>
+
+Ropa Infantil
+
+</h3>
+
+<p>
+
+Modificaciones y reparaciones para prendas infantiles
+con acabados delicados.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<i class="fa-solid fa-bag-shopping"></i>
+
+<h3>
+
+Bolsos y Accesorios
+
+</h3>
+
+<p>
+
+Reparación de bolsos,
+cambios de cierres,
+costuras,
+correas y más.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<i class="fa-solid fa-scissors"></i>
+
+<h3>
+
+Dobladillos y Ajustes
+
+</h3>
+
+<p>
+
+Acortamos mangas,
+pantalones,
+vestidos y cualquier tipo
+de prenda.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<i class="fa-solid fa-screwdriver-wrench"></i>
+
+<h3>
+
+Reparaciones Generales
+
+</h3>
+
+<p>
+
+Cambio de cremalleras,
+botones,
+resortes,
+costuras rotas
+y restauración de prendas.
+
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+
+
+
+<!-- ===========================
+COMO TRABAJAMOS
+=========================== -->
+
+<section>
+
+<div class="container">
+
+<div class="section-title">
+
+<h2>
+
+¿Cómo trabajamos?
+
+</h2>
+
+<p>
+
+Nuestro proceso es sencillo, rápido y pensado para brindarte
+la mejor experiencia.
+
+</p>
+
+</div>
+
+<div class="grid">
+
+<div class="card" style="text-align:center;">
+
+<i class="fa-solid fa-comments"></i>
+
+<h3>
+
+1. Cuéntanos qué necesitas
+
+</h3>
+
+<p>
+
+Escríbenos por WhatsApp
+o visítanos para conocer
+el arreglo que deseas.
+
+</p>
+
+</div>
+
+<div class="card" style="text-align:center;">
+
+<i class="fa-solid fa-ruler-combined"></i>
+
+<h3>
+
+2. Evaluamos la prenda
+
+</h3>
+
+<p>
+
+Tomamos medidas y
+proponemos la mejor solución
+para obtener un resultado perfecto.
+
+</p>
+
+</div>
+
+<div class="card" style="text-align:center;">
+
+<i class="fa-solid fa-scissors"></i>
+
+<h3>
+
+3. Realizamos el trabajo
+
+</h3>
+
+<p>
+
+Trabajamos cuidadosamente
+cada detalle para garantizar
+acabados profesionales.
+
+</p>
+
+</div>
+
+<div class="card" style="text-align:center;">
+
+<i class="fa-solid fa-face-smile"></i>
+
+<h3>
+
+4. ¡Disfruta tu prenda!
+
+</h3>
+
+<p>
+
+Recíbela lista para usar,
+como nueva y con el ajuste
+que estabas buscando.
+
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+
+
+
+<!--
+=====================================
+AQUÍ COMIENZA LA PARTE 3
+NO BORRES ESTA LÍNEA
+=====================================
+-->
+<!-- =====================================
+PRODUCTOS EN SATÉN
+====================================== -->
+
+<section id="productos" style="background:#fff8fa;">
+
+<div class="container">
+
+<div class="section-title">
+
+<h2>Productos en Satén</h2>
+
+<p>
+
+Complementa el cuidado de tu cabello y piel con nuestros productos
+elaborados en satén de excelente calidad.
+
+</p>
+
+</div>
+
+<div class="grid">
+
+<div class="card">
+
+<img src="images/gorro-saten1.jpg"
+style="border-radius:18px;margin-bottom:20px;">
+
+<span style="display:inline-block;background:#ffe4ec;color:#d98097;padding:6px 14px;border-radius:30px;font-size:13px;margin-bottom:15px;">
+Tendencia
+</span>
+
+<h3>Gorros de Satén</h3>
+
+<p>
+
+Ayudan a disminuir el frizz y proteger el cabello durante la noche.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<img src="images/antifaz-saten1.jpg"
+style="border-radius:18px;margin-bottom:20px;">
+
+<span style="display:inline-block;background:#ffe4ec;color:#d98097;padding:6px 14px;border-radius:30px;font-size:13px;margin-bottom:15px;">
+Más vendido
+</span>
+
+<h3>Antifaces para Dormir</h3>
+
+<p>
+
+Suaves, cómodos y elegantes para descansar mejor.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<img src="images/funda-almohada1.jpg"
+style="border-radius:18px;margin-bottom:20px;">
+
+<span style="display:inline-block;background:#ffe4ec;color:#d98097;padding:6px 14px;border-radius:30px;font-size:13px;margin-bottom:15px;">
+Nuevo
+</span>
+
+<h3>Fundas para Almohada</h3>
+
+<p>
+
+Favorecen el cuidado del cabello y ayudan a proteger la piel.
+
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+
+<!-- =====================================
+GALERÍA
+====================================== -->
+
+<section id="galeria">
+
+<div class="container">
+
+<div class="section-title">
+
+<h2>Galería de Nuestro Trabajo</h2>
+
+<p>
+
+Cada arreglo es realizado con dedicación y atención al detalle.
+
+</p>
+
+</div>
+
+<div class="grid">
+
+<div class="card" style="padding:0;overflow:hidden;">
+
+<img src="images/galeria1.jpg">
+</div>
+
+<div class="card" style="padding:0;overflow:hidden;">
+
+<img src="images/galeria2.jpg">
+
+</div>
+
+<div class="card" style="padding:0;overflow:hidden;">
+
+<img src="images/galeria3.jpg">
+
+</div>
+
+<div class="card" style="padding:0;overflow:hidden;">
+
+<img src="images/galeria4.jpg">
+
+</div>
+
+<div class="card" style="padding:0;overflow:hidden;">
+
+<img src="images/galeria5.jpg">
+
+</div>
+
+<div class="card" style="padding:0;overflow:hidden;">
+
+<img src="images/galeria6.jpg">
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+
+<!--
+=====================================
+AQUÍ COMIENZA LA PARTE 4
+NO BORRES ESTA LÍNEA
+=====================================
+-->
+<!-- =====================================
+TESTIMONIOS
+====================================== -->
+
+<section id="testimonios" style="background:#fff8fa;">
+
+<div class="container">
+
+<div class="section-title">
+
+<h2>Lo que dicen nuestros clientes</h2>
+
+<p>
+
+La satisfacción de nuestros clientes es nuestra mejor carta de presentación.
+
+</p>
+
+</div>
+
+<div class="grid">
+
+<div class="card">
+
+<div style="color:#f8b400;font-size:20px;margin-bottom:15px;">
+★★★★★
+</div>
+
+<p style="margin-bottom:20px;">
+
+"Excelente trabajo. Mi vestido quedó exactamente como lo imaginaba. Muy recomendados."
+
+</p>
+
+<h4>María Fernanda</h4>
+
+<span style="color:var(--gray);font-size:14px;">
+Cliente
+</span>
+
+</div>
+
+<div class="card">
+
+<div style="color:#f8b400;font-size:20px;margin-bottom:15px;">
+★★★★★
+</div>
+
+<p style="margin-bottom:20px;">
+
+"Entregaron mi pantalón el mismo día. Excelente atención y muy buena calidad."
+
+</p>
+
+<h4>Juan David</h4>
+
+<span style="color:var(--gray);font-size:14px;">
+Cliente
+</span>
+
+</div>
+
+<div class="card">
+
+<div style="color:#f8b400;font-size:20px;margin-bottom:15px;">
+★★★★★
+</div>
+
+<p style="margin-bottom:20px;">
+
+"Compré un gorro de satén y es de muy buena calidad. Volveré a comprar."
+
+</p>
+
+<h4>Laura Gómez</h4>
+
+<span style="color:var(--gray);font-size:14px;">
+Cliente
+</span>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+
+
+
+<!-- =====================================
+PREGUNTAS FRECUENTES
+====================================== -->
+
+<section id="faq">
+
+<div class="container">
+
+<div class="section-title">
+
+<h2>Preguntas Frecuentes</h2>
+
+<p>
+
+Estas son algunas de las preguntas que recibimos con mayor frecuencia.
+
+</p>
+
+</div>
+
+<div style="max-width:900px;margin:auto;display:flex;flex-direction:column;gap:20px;">
+
+<div class="card">
+
+<h3>¿Realizan arreglos urgentes?</h3>
+
+<p>
+
+Sí. Dependiendo del tipo de arreglo y de nuestra disponibilidad,
+podemos realizar trabajos con entrega rápida.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>¿Trabajan ropa para dama, caballero y niños?</h3>
+
+<p>
+
+Sí, realizamos ajustes y reparaciones para prendas de todas las edades.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>¿También reparan bolsos?</h3>
+
+<p>
+
+Sí. Reparamos costuras, cierres, correas y otros detalles en bolsos y accesorios.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>¿Cómo puedo solicitar una cotización?</h3>
+
+<p>
+
+Puedes escribirnos por WhatsApp o visitarnos para evaluar tu prenda sin compromiso.
+
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+
+
+
+<!-- =====================================
+CONTACTO
+====================================== -->
+
+<section id="contacto" style="background:#fff8fa;">
+
+<div class="container">
+
+<div class="section-title">
+
+<h2>Contáctanos</h2>
+
+<p>
+
+Será un gusto ayudarte con tus arreglos o resolver cualquier duda.
+
+</p>
+
+</div>
+
+<div class="hero-grid">
+
+<div>
+
+<div class="card">
+
+<h3 style="margin-bottom:25px;">
+
+Información de contacto
+
+</h3>
+
+<p style="margin-bottom:15px;">
+
+<i class="fa-brands fa-whatsapp"
+style="color:var(--primary);margin-right:10px;"></i>
+
+311 571 8471
+
+</p>
+
+<p style="margin-bottom:15px;">
+
+<i class="fa-solid fa-location-dot"
+style="color:var(--primary);margin-right:10px;"></i>
+
+Popayán, Cauca
+
+</p>
+
+<p>
+
+<i class="fa-solid fa-clock"
+style="color:var(--primary);margin-right:10px;"></i>
+
+Atención personalizada
+
+</p>
+
+<br>
+
+<a href="https://wa.me/573115718471?text=¡Hola!%20Vi%20su%20página%20web%20y%20quisiera%20recibir%20más%20información%20sobre%20sus%20servicios%20y%20productos."
+   target="_blank"
+   rel="noopener noreferrer"
+   class="btn btn-primary">
+
+    <i class="fa-brands fa-whatsapp"></i>
+
+    Escribir por WhatsApp
+
+</a>
+
+</div>
+
+</div>
+
+<div>
+
+<div class="card" style="padding:0;overflow:hidden;">
+
+<iframe
+
+src="https://maps.google.com/maps?q=Popayan&t=&z=13&ie=UTF8&iwloc=&output=embed"
+
+width="100%"
+
+height="420"
+
+style="border:0;">
+
+</iframe>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+
+
+
+<!-- =====================================
+FOOTER
+====================================== -->
+
+<footer style="background:#222;color:white;padding:60px 8%;">
+
+<div class="container">
+
+<div style="display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:40px;">
+
+<div>
+
+<h2 style="color:#fff;margin-bottom:20px;">
+
+María <span style="color:var(--primary);">C</span>
+
+</h2>
+
+<p style="line-height:1.8;color:#ddd;">
+
+Especialistas en arreglos de ropa,
+reparaciones y productos en satén.
+
+</p>
+
+</div>
+
+<div>
+
+<h3 style="margin-bottom:20px;">
+
+Enlaces
+
+</h3>
+
+<p><a href="#inicio">Inicio</a></p>
+
+<p><a href="#nosotros">Nosotros</a></p>
+
+<p><a href="#servicios">Servicios</a></p>
+
+<p><a href="#galeria">Galería</a></p>
+
+</div>
+
+<div>
+
+<h3 style="margin-bottom:20px;">
+
+Síguenos
+
+</h3>
+
+<div style="display:flex;gap:20px;font-size:24px;">
+
+<a href="#">
+
+<i class="fa-brands fa-facebook"></i>
+
+</a>
+
+<a href="#">
+
+<i class="fa-brands fa-instagram"></i>
+
+</a>
+
+<a href="#">
+
+<i class="fa-brands fa-whatsapp"></i>
+
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+<hr style="margin:40px 0;border-color:#444;">
+
+<p style="text-align:center;color:#bbb;">
+
+© 2026 María C Ajustes y Costuras.
+Todos los derechos reservados.
+
+</p>
+
+</div>
+
+</footer>
+
+
+
+
+
+<!-- BOTÓN WHATSAPP -->
+
+<a href="https://wa.me/573115718471?text=¡Hola!%20Vi%20su%20página%20web%20y%20quisiera%20recibir%20más%20información%20sobre%20sus%20servicios%20y%20productos."
+   target="_blank"
+
+   rel="noopener noreferrer"
+   aria-label="Contactar por WhatsApp"
+   title="Escríbenos por WhatsApp"	
+   style="position:fixed;
+   right:25px;
+   bottom:25px;
+   width:65px;
+   height:65px;
+   background:#25D366;
+   color:white;
+   border-radius:50%;
+   display:flex;
+   align-items:center;
+   justify-content:center;
+   font-size:34px;
+   box-shadow:0 10px 30px rgba(0,0,0,.2);
+   z-index:999;">
+
+    <i class="fa-brands fa-whatsapp"></i>
+
+</a>
+
+
+<!--
+=====================================
+AQUÍ COMIENZA LA PARTE 5 (JAVASCRIPT)
+NO BORRES ESTA LÍNEA
+=====================================
+-->
+<script>
+
+/*=========================================
+MENÚ RESPONSIVE
+=========================================*/
+
+const menuBtn = document.getElementById("menu-btn");
+const menu = document.getElementById("menu");
+
+menuBtn.addEventListener("click", () => {
+    menu.classList.toggle("active");
+});
+
+/*=========================================
+CERRAR MENÚ AL HACER CLIC
+=========================================*/
+
+document.querySelectorAll(".menu a").forEach(link => {
+    link.addEventListener("click", () => {
+        menu.classList.remove("active");
+    });
+});
+
+/*=========================================
+HEADER AL HACER SCROLL
+=========================================*/
+
+const header = document.getElementById("header");
+
+window.addEventListener("scroll", () => {
+
+    if(window.scrollY > 50){
+        header.classList.add("active");
+    }else{
+        header.classList.remove("active");
+    }
+
+});
+
+/*=========================================
+ANIMACIÓN DE ENTRADA
+=========================================*/
+
+const observer = new IntersectionObserver((entries)=>{
+
+    entries.forEach(entry=>{
+
+        if(entry.isIntersecting){
+
+            entry.target.animate([
+                {
+                    opacity:0,
+                    transform:"translateY(50px)"
+                },
+                {
+                    opacity:1,
+                    transform:"translateY(0)"
+                }
+            ],{
+
+                duration:700,
+                easing:"ease-out",
+                fill:"forwards"
+
+            });
+
+            observer.unobserve(entry.target);
+
+        }
+
+    });
+
+},{
+    threshold:.15
+});
+
+document.querySelectorAll("section").forEach(section=>{
+    observer.observe(section);
+});
+
+/*=========================================
+EFECTO HOVER GALERÍA
+=========================================*/
+
+document.querySelectorAll("#galeria img").forEach(img=>{
+
+    img.addEventListener("mouseenter",()=>{
+
+        img.style.transform="scale(1.08)";
+
+    });
+
+    img.addEventListener("mouseleave",()=>{
+
+        img.style.transform="scale(1)";
+
+    });
+
+});
+
+/*=========================================
+BOTÓN VOLVER ARRIBA
+=========================================*/
+
+const topButton = document.createElement("button");
+
+topButton.innerHTML='<i class="fa-solid fa-arrow-up"></i>';
+
+topButton.style.position="fixed";
+topButton.style.right="25px";
+topButton.style.bottom="105px";
+topButton.style.width="50px";
+topButton.style.height="50px";
+topButton.style.borderRadius="50%";
+topButton.style.border="none";
+topButton.style.cursor="pointer";
+topButton.style.background="#d98097";
+topButton.style.color="white";
+topButton.style.fontSize="18px";
+topButton.style.boxShadow="0 8px 20px rgba(0,0,0,.2)";
+topButton.style.display="none";
+topButton.style.zIndex="999";
+
+document.body.appendChild(topButton);
+
+window.addEventListener("scroll",()=>{
+
+    if(window.scrollY>500){
+
+        topButton.style.display="block";
+
+    }else{
+
+        topButton.style.display="none";
+
+    }
+
+});
+
+topButton.onclick=()=>{
+
+    window.scrollTo({
+
+        top:0,
+
+        behavior:"smooth"
+
+    });
+
+};
+
+/*=========================================
+AÑO AUTOMÁTICO FOOTER
+=========================================*/
+
+const footerText=document.querySelector("footer p:last-child");
+
+if(footerText){
+
+footerText.innerHTML=
+`© ${new Date().getFullYear()} María C Ajustes y Costuras. Todos los derechos reservados.`;
+
+}
+
+/*=========================================
+EFECTO SUAVE BOTONES
+=========================================*/
+
+document.querySelectorAll(".btn").forEach(btn=>{
+
+btn.addEventListener("mouseenter",()=>{
+
+btn.style.transition=".3s";
+
+btn.style.boxShadow="0 12px 25px rgba(217,128,151,.35)";
+
+});
+
+btn.addEventListener("mouseleave",()=>{
+
+btn.style.boxShadow="none";
+
+});
+
+});
+
+/*=========================================
+PRELOADER MUY SUAVE
+=========================================*/
+
+window.addEventListener("load",()=>{
+
+document.body.style.opacity="0";
+
+document.body.style.transition="opacity .6s";
+
+setTimeout(()=>{
+
+document.body.style.opacity="1";
+
+},100);
+
+});
+
+</script>
+
+</body>
+
+</html>
